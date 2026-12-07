@@ -8,3 +8,7 @@ const createPlayer = (name, marker) => {
         marker
     };
 };
+
+const GameController = (() => {
+
+});
